@@ -249,7 +249,7 @@
   #text(size: 13pt)[
     Dieser Ratgeber ist die Archivfassung der Schritte und Inhalte der früheren
     Übersicht „Die Schritte im Überblick“ auf karenz-wizard.at und der zugehörigen
-    Unterseiten.
+    Unterseiten. Das Projekt wurde zum 31.12.2026 eingestellt.
   ]
 
   #v(1fr)
