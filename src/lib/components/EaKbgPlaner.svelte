@@ -951,7 +951,8 @@
 
 	<section aria-labelledby="planner-title" class="timeline-section min-w-0">
 		<div class="planner-panel min-w-0">
-			<div class="planner-controls flex min-w-0 flex-col gap-4 sm:flex-row sm:items-start md:items-center sm:justify-center sm:gap-10">
+			<div class="planner-controls flex min-w-0 flex-col gap-4">
+				<div class="planner-controls__row flex min-w-0 flex-col gap-4 sm:flex-row sm:items-start sm:justify-center sm:gap-10 md:items-center">
 				<div class="flex min-w-0 flex-col gap-3 sm:flex-row sm:gap-4">
 					<div class="control-group min-w-0">
 						<label for="mother-months">Karenz-Teil 1: Mutter</label>
@@ -1108,17 +1109,18 @@
 						</div>
 					</label>
 				</div>
-
-				{#if fatherEaBlocked}
-					<div class="warning-banner" role="alert">
-						ℹ️ Die Mutter nutzt den gesamten Anspruch auf einkommensabhängiges Kinderbetreuungsgeld.
-						Der Vater kann daher keinen eaKBG-Bezug mehr geltend machen, weil er mindestens 2 Monate
-						im Zeitraum der 14 Monate ab Geburt nehmen muss (12+2 Modell). Er ist somit direkt in der unbezahlten Karenz.
-					</div>
-
-					<!-- TODO: Add warning, when ein Teil unbezahlte Karenz ist und eaKBG überschritten-->
-				{/if}
 			</div>
+
+			{#if fatherEaBlocked}
+				<div class="warning-banner" role="alert">
+					ℹ️ Die Mutter nutzt den gesamten Anspruch auf einkommensabhängiges Kinderbetreuungsgeld.
+					Der Vater kann daher keinen eaKBG-Bezug mehr geltend machen, weil er mindestens 2 Monate
+					im Zeitraum der 14 Monate ab Geburt nehmen muss (12+2 Modell). Er ist somit direkt in der unbezahlten Karenz.
+				</div>
+
+				<!-- TODO: Add warning, when ein Teil unbezahlte Karenz ist und eaKBG überschritten-->
+			{/if}
+		</div>
 
 			<div class="timeline-shell min-w-0">
 				<div
@@ -1879,7 +1881,12 @@
 	}
 
 	.planner-controls {
-		@apply w-full gap-4 border-b border-slate-200 bg-white px-4 py-3;
+		@apply w-full gap-3 border-b border-slate-200 bg-white px-4 py-3 sm:gap-4;
+	}
+
+	.planner-controls__row,
+	.warning-banner {
+		min-width: 0;
 	}
 
 	.example-presets {
@@ -1991,7 +1998,7 @@
 	}
 
 	.warning-banner {
-		@apply mt-0 rounded-[10px] border border-amber-300 bg-amber-300/20 px-4 py-3 text-sm font-semibold text-amber-700;
+		@apply mt-0 w-full rounded-[10px] border border-amber-300 bg-amber-300/20 px-4 py-3 text-sm leading-snug font-semibold text-pretty text-amber-700;
 	}
 
 	svg {
