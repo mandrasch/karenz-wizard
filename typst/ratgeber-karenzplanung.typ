@@ -212,9 +212,9 @@
   #v(26pt)
 
   #text(size: 13pt)[
-    Dieser Ratgeber fasst die Schritte und Inhalte der Übersicht
-    „Die Schritte im Überblick“ auf karenz-wizard.at und der verlinkten
-    Unterseiten zusammen.
+    Dieser Ratgeber ist die Archivfassung der Schritte und Inhalte der früheren
+    Übersicht „Die Schritte im Überblick“ auf karenz-wizard.at und der zugehörigen
+    Unterseiten.
   ]
 
   #v(1fr)
@@ -257,17 +257,16 @@
   #heading(outlined: false)[Inhalt]
   #v(6pt)
   #outline(title: none, depth: 2, indent: auto)
-  #v(22pt)
-  #qrbox("https://karenz-wizard.at/schritte-im-ueberblick/")[
-    Die Schritte im Überblick – die Online-Fassung mit interaktiven Tools
+  #v(16pt)
+  #hinweisbox("Archivfassung")[
+    Dieser Ratgeber bündelt die Schritte und Inhalte der früheren Webseiten-Übersicht
+    „Die Schritte im Überblick“ in einer dauerhaft lesbaren Fassung. Die
+    nicht-interaktiven Webseiten-Inhalte werden offline genommen; die interaktiven
+    Werkzeuge auf karenz-wizard.at – u. a. der eaKBG-Planer – bleiben verfügbar.
   ]
   #v(8pt)
-  #hinweisbox("So nutzt du diesen Ratgeber")[
-    Der Ratgeber folgt dem roten Faden der Webseite: von den ersten Fristen über
-    Papamonat und eaKBG-Anspruch bis zur Aufteilung, Betreuung, Antragstellung und
-    weiteren Optionen. Zu jedem Schritt sind die Kurzbeschreibung und die Inhalte
-    der zugehörigen Unterseite zusammengeführt. Was zu euch passt, entscheidet ihr
-    selbst – und lasst es vor der Antragstellung bei AK oder ÖGK prüfen.
+  #qrbox("https://karenz-wizard.at/eakbg-planer/")[
+    eaKBG-Planer – Karenz interaktiv aufteilen (bleibt online)
   ]
 ]
 
@@ -287,8 +286,9 @@
   für dein Kind da sein kannst in den ersten Jahren, bspw. durch Eltern-Teilzeit.
 ]
 
-Der Ratgeber folgt der Reihenfolge der Webseite „Die Schritte im Überblick“.
-Jeder Schritt enthält die Kurzbeschreibung (Teaser) und die Inhalte der
+Dieser Ratgeber ist die Archivfassung der früheren Webseiten-Übersicht „Die
+Schritte im Überblick“: Er führt in derselben Reihenfolge durch die Schritte und
+enthält zu jedem Schritt die Kurzbeschreibung (Teaser) und die Inhalte der
 zugehörigen Unterseite. Die Reihenfolge versteht sich als roter Faden – nicht
 jede Option passt zu jeder Familie und manche Schritte können parallel oder
 später relevant werden.
@@ -330,8 +330,7 @@ Falls ihr keine Infos zu Veranstaltungen findet, fragt am besten einfach kurz be
 eurer AK nach! Auch Initiativen wie der Verein Papainfo bieten Webinare an.
 
 #hinweisbox("Wo findest du Termine?")[
-  - #link("https://karenz-wizard.at/ak-beratung/")[AK Beratung und Info-Veranstaltungen]
-  - #link("https://karenz-wizard.at/sonstige-beratungen/")[Sonstige Beratungen, bspw. Papainfo-Webinare]
+  - #link("https://www.arbeiterkammer.at/")[Arbeiterkammer – Info-Veranstaltungen und Webinare]
   - #link("https://www.papainfo.at/#termine")[Papainfo – Termine & Online-Workshop für werdende Väter]
 ]
 
@@ -354,9 +353,9 @@ Arbeitgeber muss dich jedoch nur unbezahlt freistellen.
 
 Es gibt jedoch hierfür eine staatliche Förderung für diesen Monat, den
 Familienzeitbonus. Dieser ist an die 182-Tage-Regel (= ca. 6 Monate durchgehende
-Arbeit vor Geburt) gekoppelt. Berechne auf der Webseite deinen 182-Tage-Zeitraum
-vor der Geburt und prüfe, ob du durchgehend gearbeitet und kein
-AMS-/Notstands-/Weiterbildungsgeld bezogen hast. Erfüllst du die Voraussetzungen,
+Arbeit vor Geburt) gekoppelt. Berechne mit dem interaktiven Rechner auf
+karenz-wizard.at deinen 182-Tage-Zeitraum vor der Geburt und prüfe, ob du
+durchgehend gearbeitet und kein AMS-/Notstands-/Weiterbildungsgeld bezogen hast. Erfüllst du die Voraussetzungen,
 bekommst du im Papamonat den Familienzeitbonus vom Staat gezahlt.
 
 Erfüllst du die Voraussetzungen nicht, kannst du den Papamonat dennoch nehmen –
@@ -406,9 +405,8 @@ hatte. Ich konnte den Papamonat beim neuen Arbeitgeber aber problemlos als
 unbezahlte Freistellung nehmen; mein Arbeitgeber hat mich während dieser Zeit von
 der Sozialversicherung abgemeldet. Für die Krankenversicherung habe ich die
 6-wöchige Schutzfrist der ÖGK genutzt (weil die Mitversicherung als unverheiratetes
-Paar wegen der
-#link("https://karenz-wizard.at/blog/antwort-presseanfrage-oegk-unbezahlte-karenz-mitversicherung/")[Haushaltsführungs-Klausel]
-nicht ganz verständlich war – sie hätte aber vermutlich auch funktioniert). Den
+Paar wegen der Haushaltsführungs-Klausel nicht ganz verständlich war – sie hätte
+aber vermutlich auch funktioniert). Den
 Papamonat musste ich natürlich von Ersparnissen finanzieren, Gehalt gab es ja
 nicht.
 
@@ -449,8 +447,8 @@ um deine Partnerin auch im Krankenhaus unterstützen zu können nach der Geburt.
 
 Prüft für euch die 182-Tage-Regel: 6 Monate durchgehend erwerbstätig, kein AMS-,
 Notstands- oder Weiterbildungsgeld. Obacht: Die Stichtage für die 182 Tage sind
-für Mutter und Vater unterschiedlich! Berechnet den Stichtag auf der Webseite im
-interaktiven Tool.
+für Mutter und Vater unterschiedlich! Berechnet den Stichtag mit dem interaktiven
+Rechner auf karenz-wizard.at/eakbg-anspruch/.
 
 Falls nur einer von euch Anspruch auf eaKBG hat, bekommt der andere den
 Basissatz Sonderleistung 1 (~1.200 €/Monat) für seine Karenzmonate. Dies ist
@@ -458,8 +456,8 @@ ebenso ohne aktuelles Arbeitsverhältnis möglich.
 
 Hat keiner von euch Anspruch, dann könnt ihr nur das pauschale
 Kinderbetreuungsgeld-Konto nutzen. Dieses ist nicht auf 14 Monate begrenzt wie
-das eaKBG, aber die Fördersumme ist deutlich niedriger. Prüft euren Anspruch auf
-der Webseite!
+das eaKBG, aber die Fördersumme ist deutlich niedriger. Prüft euren Anspruch mit
+dem interaktiven Rechner.
 
 #hinweisbox("Crashkurs Kinderbetreuungsgeld")[
   - In Österreich gibt es zwei Fördermodelle: das *einkommensabhängige
@@ -564,8 +562,7 @@ werden:
   [
     Der anspruchsberechtigte Elternteil erhält das eaKBG für seine Karenzmonate.
     Der andere Elternteil bekommt für seine Karenzmonate
-    #link("https://karenz-wizard.at/sonderleistung-1/")[Sonderleistung I]
-    ausgezahlt – ein fixer Tagessatz, unabhängig vom Einkommen. 2025 lag dieser
+    *Sonderleistung I* ausgezahlt – ein fixer Tagessatz, unabhängig vom Einkommen. 2025 lag dieser
     bei 41,14 €/Tag, was rund 1.200 € pro Monat bedeutet.
   ],
   [
@@ -635,8 +632,8 @@ unbezahlter Karenz) hinterlegt.
   eaKBG-Planer: eure Karenz-Aufteilung interaktiv ausprobieren
 ]
 
-Unter dem Planer findest du auf der Webseite zusätzlich die optionalen
-Sub-Schritte 5.1 bis 5.4 sowie weiterführende Videos und Quellen.
+Die optionalen Sub-Schritte 5.1 bis 5.4 findest du in den folgenden Kapiteln
+dieses Ratgebers.
 
 #quellen[
   - #link("https://www.youtube.com/watch?v=_68qceI3lLU")[Video: Teilung Karenz und Kinderbetreuungsgeld in Österreich (AK)]
@@ -696,7 +693,7 @@ Die mitversicherte Person erzieht aktuell ein Kind oder mehrere Kinder im
 gemeinsamen Haushalt.
 #link("https://www.oegk.at/cdscontent/?contentid=10007.870665&portal=oegkportal")[Quelle: oegk.at]
 
-*Verheiratete Paare:* Hier reicht es laut ÖGK-Webseite anscheinend, die normalen
+*Verheiratete Paare:* Hier reicht es laut ÖGK anscheinend, die normalen
 Anforderungen zu erfüllen. Ein Nachweis der Haushaltsführung ist nicht nötig.
 
 *Unverheiratete Paare – Prüfformular Haushaltsführung:* Die aktuelle Lage ist
@@ -713,14 +710,13 @@ Es darf außerdem kein Ehegatte oder eingetragener Partner im Haushalt leben.
 Monaten unbezahlt den Haushalt führen.*
 
 Falls eine Mitversicherung nicht möglich sein sollte, kann man sich selbst bei
-der ÖGK die freiwillige Selbstversicherung (laut Webseite 526,79 €/Monat) nehmen
+der ÖGK die freiwillige Selbstversicherung (laut ÖGK-Angabe 526,79 €/Monat) nehmen
 und direkt die Herabsetzung der Beiträge beantragen:
 #link("https://www.gesundheitskasse.at/cdscontent/?contentid=10007.867315&portal=oegkportal")[Selbstversicherung in der Krankenversicherung – Herabsetzung des Beitrages beantragen].
 
 #quellen[
   - #link("https://www.gesundheitskasse.at/cdscontent/?contentid=10007.870665&portal=oegkportal")[ÖGK: Mitversicherung Partner:in – Voraussetzungen]
   - #link("https://www.gesundheitskasse.at/cdscontent/?contentid=10007.867315&portal=oegkportal")[ÖGK: Selbstversicherung – Herabsetzung des Beitrages]
-  - #link("https://karenz-wizard.at/blog/antwort-presseanfrage-oegk-unbezahlte-karenz-mitversicherung/")[Antwort der ÖGK zur Anfrage „Unbezahlte Karenz und Mitversicherung – haushaltsführende Person“]
   - #link("https://www.reddit.com/r/Austria/comments/1mqnclb/%C3%B6gk_mitversicherung_partnerin_unverheiratet_was/")[Reddit-Diskussion: ÖGK Mitversicherung Partner:in (unverheiratet)]
   - #link("https://www.reddit.com/r/FinanzenAT/comments/1mkydzk/ea_kinderbetreuungsgeld_und_danach_unbezahlte/")[Reddit-Diskussion: eaKBG und danach unbezahlte Karenz – Kranken- & Pensionsversicherung]
 ]
@@ -826,14 +822,13 @@ Recht auf Karenz hinaus zu verlängern – falls der Arbeitgeber dies erlaubt.
 === Ohne Job – trotzdem Anspruch auf Sonderleistung 1
 
 Falls dein/e Partner/in Anspruch auf einkommensabhängiges Kinderbetreuungsgeld
-hat, dann kannst du den Basissatz
-#link("https://karenz-wizard.at/sonderleistung-1/")[Sonderleistung 1] beziehen.
-Damit bekommt man zumindest ca. 1.200 € / Monat und ist krankenversichert.
+hat, dann kannst du den Basissatz *Sonderleistung 1* beziehen. Damit bekommt man
+zumindest ca. 1.200 € / Monat und ist krankenversichert.
 
 Während du Sonderleistung 1 bekommst, musst du dich vom AMS Arbeitslosengeld für
-diese Zeit abmelden. Ein gleichzeitiger Bezug ist nicht möglich. Siehe
-#link("https://karenz-wizard.at/sonderleistung-1/")[Sonderleistung 1] für alle
-Infos.
+diese Zeit abmelden. Ein gleichzeitiger Bezug ist nicht möglich. Weitere Infos
+zum einkommensabhängigen Kinderbetreuungsgeld findest du bei der
+#link("https://www.arbeiterkammer.at/kbg")[Arbeiterkammer].
 
 === Familienzuschlag beim Arbeitslosengeld
 
@@ -888,8 +883,7 @@ beide Eltern wieder arbeiten gehen möchten – beziehungsweise aus finanziellen
 Gründen wieder arbeiten gehen müssen.
 
 Die Alternativen zur Fremdbetreuung in der Kindergartengruppe sind die
-#link("https://karenz-wizard.at/elternteilzeit-20-20/")[Eltern-Teilzeit von Mutter und Vater im 20h/20h-Modell],
-die #link("https://karenz-wizard.at/unbezahlte-karenz/")[unbezahlte Karenz],
+Eltern-Teilzeit von Mutter und Vater im 20h/20h-Modell, die unbezahlte Karenz,
 Großeltern, die Betreuung mit einer Tagesmutter/einem Tagesvater in kleineren
 Gruppen o. Ä.
 
@@ -969,7 +963,6 @@ Werte – und eure finanzielle Realität – am besten funktioniert.
   - #link("https://www.derstandard.at/story/2000144233864/mama-geht-arbeiten-aber-was-macht-es-mit-den-kleinen")[derStandard: Mama geht arbeiten – aber was macht es mit den Kleinen?]
   - #link("https://www.derstandard.at/story/2000145323610/geht-es-fremdbetreuten-kindern-wirklich-schlechter")[derStandard: Geht es fremdbetreuten Kindern wirklich schlechter?]
   - #link("https://www.noe.gv.at/noe/Kindergaerten-Schulen/Elternfragen_zum_Thema_Kindergarten.html")[Niederösterreich: Elternfragen zum Thema Kindergarten]
-  - #link("https://karenz-wizard.at/ab-wann-fremdbetreuung/")[Ab wann in Fremdbetreuung / Kindergarten? – Karenz Wizard]
 ]
 
 
@@ -989,18 +982,12 @@ Werte – und eure finanzielle Realität – am besten funktioniert.
   Beratung direkt klären.
 ]
 
-#fristbox("Wichtig: Eure Planung überprüfen lassen!")[
-  Nutzt die individuelle Beratung unbedingt, bevor ihr einen Antrag abschickt,
-  damit euch kein Geld verloren geht bzw. ihr etwas überseht. Jede
-  Familiensituation ist individuell.
-]
-
 === Beratungsstellen im Überblick
 
-#link("https://karenz-wizard.at/ak-beratung/")[AK-Beratung] ·
-#link("https://karenz-wizard.at/oegk-beratung/")[ÖGK-Beratung] ·
-#link("https://karenz-wizard.at/sonstige-beratungen/")[Sonstige Beratungen] ·
-#link("https://karenz-wizard.at/feministische-beratung/")[Feministische Beratung?]
+- #link("https://www.arbeiterkammer.at/")[Arbeiterkammer] – Beratung und Info-Veranstaltungen
+- #link("https://www.gesundheitskasse.at/")[ÖGK] – Beratung
+- Weitere Beratungsstellen und Initiativen (z. B. Papainfo)
+- Feministische Beratung: zusätzliche Angebote in deinem Umfeld erfragen
 
 === Den Kinderbetreuungsgeld-Antrag stellen – wie läuft das ab?
 
@@ -1022,15 +1009,13 @@ zweiten Antrag ein.
 === Systemwahl – der erste Antrag legt es fest
 
 Das Elternteil, das zuerst seinen Karenzteil beantragt, legt das Fördermodell
-für das Paar fest. Auf der Webseite findest du dazu einen Screenshot aus dem
-Antrag (Version „KBGG1 – Jänner 2025“). Der Antrag als PDF sowie das erwähnte
-Informationsblatt KBGG2 können auf
+für das Paar fest. Die Systemwahl ist Teil des Antrags (Version „KBGG1 – Jänner
+2025“). Der Antrag als PDF sowie das Informationsblatt KBGG2 können auf
 #link("https://www.oegk.at/cdscontent/?contentid=10007.879630&portal=oegkportal")[oegk.at]
 heruntergeladen werden.
 
 #quellen[
   - #link("https://www.oegk.at/cdscontent/?contentid=10007.879630&portal=oegkportal")[Anspruch und Antrag auf Kinderbetreuungsgeld – ÖGK]
-  - #link("https://karenz-wizard.at/planung-ueberpruefen-und-antrag-stellen/")[Planung überprüfen & Antrag stellen – Karenz Wizard]
 ]
 
 
@@ -1049,10 +1034,6 @@ heruntergeladen werden.
 ]
 
 Aktuell beträgt der Bonus 500 € pro Person (einmalige Auszahlung).
-
-#finanzbox("Partnerschaftsbonus")[
-  500 € pro Person – einmalige Auszahlung, wenn die Voraussetzungen erfüllt sind.
-]
 
 === Kritischer Kommentar
 
@@ -1082,8 +1063,7 @@ sich für 12/2 entscheiden.
     Sprich mit deiner Partnerin über die freiwillige Option des Pensionssplittings.
   ]
 
-  Für diesen Schritt verweist die Webseite auf weiterführende Informationen der
-  Arbeiterkammer:
+  Weiterführende Informationen der Arbeiterkammer:
 
   #quellen[
     - #link("https://www.arbeiterkammer.at/beratung/arbeitundrecht/pension/pensionshoehe/Kindererziehungszeiten.html#heading_Was_ist_Pensionssplitting_")[Was ist Pensionssplitting? (Kindererziehungszeiten) – Arbeiterkammer]
@@ -1096,28 +1076,30 @@ sich für 12/2 entscheiden.
 //  ABSCHLUSS
 // ============================================================
 
-= Weiterlesen & Quellen
+#block(breakable: false)[
+  = Archivhinweis & interaktive Werkzeuge
 
-Dieser Ratgeber ist die PDF-Fassung der Übersicht „Die Schritte im Überblick“
-auf karenz-wizard.at. Dort findest du die Schritte auch online, inklusive der
-interaktiven Rechner und des eaKBG-Planers. Alle Angaben ohne Gewähr; Stand:
-Dezember 2026.
+  Dieser Ratgeber ist die Archivfassung der Schritt-für-Schritt-Inhalte von
+  karenz-wizard.at. Die nicht-interaktiven Webseiten-Inhalte werden nicht mehr
+  online vorgehalten. Die interaktiven Werkzeuge – insbesondere der eaKBG-Planer –
+  bleiben auf karenz-wizard.at verfügbar. Alle Angaben ohne Gewähr; Stand:
+  Dezember 2026.
 
-#qrbox("https://karenz-wizard.at/schritte-im-ueberblick/")[
-  Die Schritte im Überblick – Online-Fassung mit interaktiven Tools
-]
+  #qrbox("https://karenz-wizard.at/eakbg-planer/")[
+    eaKBG-Planer – Karenz interaktiv aufteilen
+  ]
 
-#v(6pt)
+  #v(6pt)
 
-#qrbox("https://karenz-wizard.at/pdf-ratgeber/")[
-  Weiterer Ratgeber: Wie man als Vater mehr als zwei Monate Karenz nimmt
-]
+  #qrbox("https://karenz-wizard.at/pdf-ratgeber/")[
+    Weiterer Ratgeber: Wie man als Vater mehr als zwei Monate Karenz nimmt
+  ]
 
-#v(8pt)
+  #v(8pt)
 
-#hinweisbox("Feedback & Fehler gefunden?")[
-  Der Karenz Wizard ist ein privates Hobbyprojekt für mehr Väterbeteiligung und
-  Gleichberechtigung. Feedback, Ergänzungen und Hinweise auf Fehler sind sehr
-  willkommen: #link("https://karenz-wizard.at/")[karenz-wizard.at] ·
-  #link("https://github.com/mandrasch/karenz-wizard")[GitHub]
+  #hinweisbox("Feedback & Fehler gefunden?")[
+    Der Karenz Wizard ist ein privates Hobbyprojekt für mehr Väterbeteiligung und
+    Gleichberechtigung. Hinweise auf Fehler im Ratgeber sind sehr willkommen:
+    #link("https://github.com/mandrasch/karenz-wizard")[GitHub]
+  ]
 ]
