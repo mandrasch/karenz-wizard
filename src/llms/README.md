@@ -1,14 +1,18 @@
-# /llms.txt
+# /llms.txt und /llms-full.txt
 
-Quelle für den Build-Endpoint `src/pages/llms.txt.ts` (ausgeliefert als
-`https://karenz-wizard.at/llms.txt`).
+Quellen für die Build-Endpoints `src/pages/llms.txt.ts` und
+`src/pages/llms-full.txt.ts` (ausgeliefert als
+`https://karenz-wizard.at/llms.txt` bzw. `/llms-full.txt`).
 
 - `index.ts` setzt Kopf, Links, Quellen und Projektangaben zusammen.
-- `ratgeber-karenzplanung.md` und `ratgeber-vaeterkarenz.md` enthalten die
-  kompakte Kernfassung der beiden PDF-Ratgeber.
+- `ratgeber-vaeterkarenz.md` enthält die kompakte Kernfassung des
+  PDF-Ratgebers.
+- `ratgeber-vaeterkarenz-full.md` enthält den vollständigen Ratgebertext.
 
-Die Ratgeber-Inhalte wurden einmalig manuell aus
-`typst/ratgeber-karenzplanung.typ` und `typst/ratgeber-vaeterkarenz.typ`
-übernommen (kein experimenteller Typst-HTML-Export im Build). Da das Projekt
-eingestellt ist, bleiben die Dateien stabil; bei späteren Änderungen an den
-Typst-Quellen müssen die Markdown-Dateien hier von Hand mitgepflegt werden.
+Die Ratgeber-Inhalte wurden einmalig aus `typst/ratgeber-vaeterkarenz.typ`
+übernommen. Der Volltext entstand über den Typst-HTML-Export (mit einer
+kleinen Anpassung für die vom HTML-Export ausgelassenen QR-Boxen) und wurde
+für Markdown bereinigt; im Build wird Typst nicht erneut ausgewertet. Da das
+Projekt eingestellt ist, bleiben die Dateien stabil. Bei späteren Änderungen
+an der Typst-Quelle müssen die Markdown-Dateien hier von Hand mitgepflegt
+werden.

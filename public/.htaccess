@@ -29,11 +29,11 @@
     Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
 
-  # llms.txt (generated at build time)
+  # llms.txt / llms-full.txt (generated at build time)
   # Cache: 0s (always revalidate)
   # Reason: status, links and guide summaries change on every deploy
-  <Files "llms.txt">
+  <FilesMatch "^llms(-full)?\.txt$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
-  </Files>
+  </FilesMatch>
 
 </IfModule>

@@ -1,14 +1,18 @@
-// Builds `/llms.txt` at build time (see src/pages/llms.txt.ts).
+// Builds `/llms.txt` and `/llms-full.txt` at build time
+// (see src/pages/llms.txt.ts and src/pages/llms-full.txt.ts).
 //
-// The Ratgeber summaries in this folder are a one-time, manually curated port
-// from typst/ratgeber-karenzplanung.typ and typst/ratgeber-vaeterkarenz.typ.
-// Typst's HTML export is still experimental, so we do not extract from it in
-// the build step. If the Typst guides are edited later, update the matching
-// Markdown file here as well (see README.md in this folder).
-import karenzplanungContent from './ratgeber-karenzplanung.md?raw';
+// The Ratgeber files in this folder are a one-time, manual port from
+// typst/ratgeber-vaeterkarenz.typ. Typst's HTML export is still experimental
+// (and drops grid content such as QR boxes), so we do not extract from it in
+// the build step. If the Typst guide is edited later, update the matching
+// Markdown files here as well (see README.md in this folder).
 import vaeterkarenzContent from './ratgeber-vaeterkarenz.md?raw';
+import vaeterkarenzFullContent from './ratgeber-vaeterkarenz-full.md?raw';
 
 const SITE = 'https://karenz-wizard.at';
+const RATGEBER_PDF_URL = `${SITE}/pdf-ratgeber/ratgeber-vaeterkarenz.pdf`;
+const RATGEBER_TITLE =
+  'Wie man als Vater mehr als zwei Monate Karenz nimmt – oder anderweitig mehr Verantwortung übernimmt in den ersten Jahren mit Kind';
 
 type LinkItem = {
   title: string;
@@ -16,33 +20,11 @@ type LinkItem = {
   description: string;
 };
 
-type Guide = LinkItem & {
-  content: string;
-};
-
-const guides: Guide[] = [
-  {
-    title: 'Gleichberechtigte Karenz-Planung: Schritt für Schritt',
-    url: `${SITE}/pdf-ratgeber/ratgeber-karenzplanung.pdf`,
-    description:
-      'Archivfassung, Stand Dezember 2026. Begleitet werdende Eltern in acht Schritten durch die Karenzplanung in Österreich – von Fristen und Papamonat über eaKBG-Anspruch und Karenzaufteilung bis zu Fremdbetreuung, Antrag und Partnerschaftsbonus.',
-    content: karenzplanungContent.trim(),
-  },
-  {
-    title:
-      'Wie man als Vater mehr als zwei Monate Karenz nimmt – oder anderweitig mehr Verantwortung übernimmt in den ersten Jahren mit Kind',
-    url: `${SITE}/pdf-ratgeber/ratgeber-vaeterkarenz.pdf`,
-    description:
-      'Entwurf v0.1, Mai 2026. Zeigt Optionen für mehr Väterkarenz in Österreich und erläutert die beiden Modelle des Kinderbetreuungsgelds.',
-    content: vaeterkarenzContent.trim(),
-  },
-];
-
 const siteLinks: LinkItem[] = [
   {
-    title: 'Ratgeber & PDF-Downloads',
+    title: 'Ratgeber & PDF-Download',
     url: `${SITE}/pdf-ratgeber/`,
-    description: 'Übersicht und Download der beiden PDF-Ratgeber.',
+    description: 'Übersicht und Download des PDF-Ratgebers.',
   },
   {
     title: 'Die Schritte im Überblick',
@@ -134,20 +116,23 @@ export function buildLlmsTxt(): string {
     '',
     'Sprache: Deutsch (Österreich) · Stand: 31. Dezember 2026 · Inhalte unter CC0 / Public Domain',
     '',
-    'Der Karenz Wizard ist eine „Hilfe zur Selbsthilfe“ für werdende Väter und Eltern in Österreich, die mehr als die üblichen zwei Monate Karenz planen oder gleichberechtigt Verantwortung für ihr Kind übernehmen möchten. Die beiden PDF-Ratgeber bündeln die Inhalte dauerhaft; der interaktive eaKBG-Planer und die Anspruchsrechner bleiben online.',
+    `Der Karenz Wizard ist eine „Hilfe zur Selbsthilfe“ für werdende Väter und Eltern in Österreich, die mehr als die üblichen zwei Monate Karenz planen oder gleichberechtigt Verantwortung für ihr Kind übernehmen möchten. Der PDF-Ratgeber bündelt die Inhalte dauerhaft; der vollständige Ratgebertext steht zusätzlich unter ${SITE}/llms-full.txt bereit. Der interaktive eaKBG-Planer und die Anspruchsrechner bleiben online.`,
     '',
     '## Ratgeber (PDF)',
     '',
-    ...guides.map((guide) => `- [${guide.title}](${guide.url}): ${guide.description}`),
+    `- [${RATGEBER_TITLE}](${RATGEBER_PDF_URL}): Entwurf v0.1, Mai 2026. Zeigt Optionen für mehr Väterkarenz in Österreich und erläutert die beiden Modelle des Kinderbetreuungsgelds.`,
     '',
-    ...guides.flatMap((guide) => [`### ${guide.title}`, '', guide.content, '']),
+    `### ${RATGEBER_TITLE}`,
+    '',
+    vaeterkarenzContent.trim(),
+    '',
     '## Webseite',
     '',
     ...linkList(siteLinks),
     '',
     '## Offizielle Quellen',
     '',
-    'Die Ratgeber verweisen auf diese und weitere Quellen. Maßgeblich sind die Angaben der zuständigen Stellen.',
+    'Der Ratgeber verweist auf diese und weitere Quellen. Maßgeblich sind die Angaben der zuständigen Stellen.',
     '',
     ...linkList(officialSources),
     '',
@@ -161,6 +146,29 @@ export function buildLlmsTxt(): string {
     '- **Quellcode:** https://github.com/mandrasch/karenz-wizard',
     '- **Kontakt:** matthias-andrasch-kontakt@mailbox.org',
     '- **Hinweis:** Keine Rechts-, Steuer- oder Sozialberatung. Alle Angaben ohne Gewähr; für verbindliche Auskünfte wende dich an Arbeiterkammer, ÖGK oder Gewerkschaft/Betriebsrat.',
+    '',
+  ];
+
+  return lines.join('\n');
+}
+
+export function buildLlmsFullTxt(): string {
+  const lines = [
+    '# Karenz Wizard – Ratgeber-Volltext',
+    '',
+    `> Volltext des Ratgebers „${RATGEBER_TITLE}“ (Entwurf v0.1, Mai 2026). Privates, nichtkommerzielles Projekt von Matthias Andrasch; eingestellt zum 31.12.2026 und als Archiv verfügbar. Keine Rechts-, Steuer- oder Sozialberatung; alle Angaben ohne Gewähr.`,
+    '',
+    `Sprache: Deutsch (Österreich) · Stand: 31. Dezember 2026 · PDF: ${RATGEBER_PDF_URL}`,
+    '',
+    `- **PDF:** [Ratgeber herunterladen](${RATGEBER_PDF_URL})`,
+    `- **Übersicht:** [llms.txt](${SITE}/llms.txt)`,
+    '- **Autor:** Matthias Andrasch',
+    '- **Lizenz:** Inhalte unter CC0 / Public Domain (https://creativecommons.org/publicdomain/zero/1.0/)',
+    '- **Hinweis:** Volltext aus den Typst-Quellen des Ratgebers übernommen; Formatierung für Markdown vereinfacht, Links und Inhalte entsprechen dem Ratgeber.',
+    '',
+    '---',
+    '',
+    vaeterkarenzFullContent.trim(),
     '',
   ];
 

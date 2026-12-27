@@ -41,6 +41,7 @@ jobs:
           test -f dist/pdf-ratgeber/index.html
           test -f dist/pdf-ratgeber/ratgeber-vaeterkarenz.pdf
           test -f dist/llms.txt
+          test -f dist/llms-full.txt
 
       - name: Upload PDF artifact 📦
         uses: actions/upload-artifact@v7
