@@ -40,6 +40,7 @@ jobs:
           test -f dist/eakbg-planer/index.html
           test -f dist/pdf-ratgeber/index.html
           test -f dist/pdf-ratgeber/ratgeber-vaeterkarenz.pdf
+          test -f dist/llms.txt
 
       - name: Upload PDF artifact 📦
         uses: actions/upload-artifact@v7
