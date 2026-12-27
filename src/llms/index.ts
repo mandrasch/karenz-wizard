@@ -50,12 +50,6 @@ const siteLinks: LinkItem[] = [
     description: 'Interaktiver Rechner zu Anspruch und Stichtag für den Papamonat.',
   },
   {
-    title: 'Bye Bye, Karenz Wizard!',
-    url: `${SITE}/blog/bye-bye-karenz-wizard/`,
-    description:
-      'Abschiedsbeitrag: Warum das Projekt eingestellt wurde und was als Archiv verfügbar bleibt.',
-  },
-  {
     title: 'Über das Projekt',
     url: `${SITE}/ueber/`,
     description: 'Hintergrund, Ziele und Entstehungsgeschichte des Karenz Wizards.',
