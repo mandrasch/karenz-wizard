@@ -132,6 +132,41 @@
 // Einleitungstext / Teaser eines Schritts etwas hervorheben
 #let lead(inhalt) = block(below: 12pt, text(size: 11.5pt, fill: luma(55), inhalt))
 
+// Kompakte Schrittkarte für die Überblicksseite (angelehnt an die Karten
+// auf /schritte-im-ueberblick/). Die Seitenzahl wird automatisch aus dem
+// Ziel-Label berechnet, damit sie sich beim Umsortieren mitaktualisiert.
+#let schrittkarte(nummer, kicker, titel, ziel, sub: false) = block(
+  width: 100%,
+  fill: if sub { luma(251) } else { white },
+  inset: (
+    left: if sub { 34pt } else { 10pt },
+    right: 10pt,
+    top: 4pt,
+    bottom: 4pt,
+  ),
+  radius: 5pt,
+  stroke: if sub { 0.6pt + luma(220) } else { 0.7pt + luma(205) },
+  above: 0pt,
+  below: 3pt,
+  breakable: false,
+  grid(
+    columns: (auto, 1fr, auto),
+    column-gutter: if sub { 8pt } else { 11pt },
+    align: (left + top, left + top, right + horizon),
+    text(
+      size: if sub { 11pt } else { 15pt },
+      weight: "bold",
+      fill: if sub { luma(150) } else { rgb("#C94D54") },
+    )[#nummer],
+    [
+      #text(size: 7.2pt, weight: "bold", fill: luma(115), tracking: 0.5pt)[#upper(kicker)] \
+      #v(1pt)
+      #text(size: if sub { 9.8pt } else { 10.5pt }, weight: "bold", fill: luma(35))[#titel]
+    ],
+    context text(size: 8pt, fill: luma(125))[S. #counter(page).at(ziel).first()],
+  ),
+)
+
 // QR-Box: kleiner schwarz/weisser QR-Code + Titel + Link (toner-sparsam).
 // QR via Paket "tiaoma" (wird beim ersten Compile in den Typst-Cache geladen).
 #import "@preview/tiaoma:0.3.0"
@@ -286,12 +321,22 @@
   für dein Kind da sein kannst in den ersten Jahren, bspw. durch Eltern-Teilzeit.
 ]
 
-Dieser Ratgeber ist die Archivfassung der früheren Webseiten-Übersicht „Die
-Schritte im Überblick“: Er führt in derselben Reihenfolge durch die Schritte und
-enthält zu jedem Schritt die Kurzbeschreibung (Teaser) und die Inhalte der
-zugehörigen Unterseite. Die Reihenfolge versteht sich als roter Faden – nicht
-jede Option passt zu jeder Familie und manche Schritte können parallel oder
-später relevant werden.
+
+#schrittkarte("1", "Schritt 1: Keine Frist verpassen", "Registriert euch beim AK Elternkalender", <step-1>)
+#schrittkarte("2", "Schritt 2: Informiert euch zu Terminen", "Gibt es in nächster Zeit Info-Veranstaltungen?", <step-2>)
+#schrittkarte("3", "Schritt 3: Familienzeitbonus-Anspruch prüfen für Papamonat", "Der erste (Papa-)Monat steht dir immer zu!", <step-3>)
+#schrittkarte("4", "Schritt 4: eaKBG-Anspruch prüfen (182-Tage-Regel)", "Hat mindestens einer von euch Anspruch auf einkommensabhängiges Kinderbetreuungsgeld?", <step-4>)
+#schrittkarte("5", "Schritt 5: Die Zeit und Aufteilung", "Wie wollt ihr die Karenzmonate aufteilen? Könnt ihr mehr als zwei Monate Väterkarenz ermöglichen?", <step-5>)
+#schrittkarte("5.1", "Option: Unbezahlte Karenzmonate anhängen", "Unbezahlte Karenz: Länger in Karenz sein als Vater", <step-5-1>, sub: true)
+#schrittkarte("5.2", "Option: Eltern-Teilzeit", "Das 20h/20h-Modell: Gemeinsam anpacken mit Eltern-Teilzeit!", <step-5-2>, sub: true)
+#schrittkarte("5.3", "Option: Bezahlter (oder unbezahlter) Urlaub", "Väterkarenz durch Urlaub verlängern", <step-5-3>, sub: true)
+#schrittkarte("5.4", "Infos zur „AMS-Karenz“", "Arbeitssuchend & „Karenz“?", <step-5-4>, sub: true)
+#schrittkarte("6", "Schritt 6: Die (eigentlich) große Entscheidung", "Ab wann soll euer Kind in Fremdbetreuung / Kindergarten gehen?", <step-6>)
+#schrittkarte("7", "Schritt 7: Beratung nutzen & Antrag", "Eure Planung überprüfen lassen und den Kinderbetreuungsgeld-Antrag stellen", <step-7>)
+#schrittkarte("8", "Schritt 8: Kinderbetreuungsgeld 50:50 oder 60:40 aufgeteilt?", "Anspruch auf Partnerschaftsbonus", <step-8>)
+#schrittkarte("9", "Schritt 9", "Pensionssplitting", <step-9>)
+
+#pagebreak(weak: true)
 
 
 // ============================================================
@@ -299,6 +344,7 @@ später relevant werden.
 // ============================================================
 
 = Schritt 1: Registriert euch beim AK Elternkalender
+<step-1>
 
 #lead[
   Willkommen in deinem neuen Abenteuer! In Zukunft wird es einige Fristen geben,
@@ -319,6 +365,7 @@ ist kostenfrei. Am besten noch heute erledigen:
 // ============================================================
 
 = Schritt 2: Gibt es in nächster Zeit Info-Veranstaltungen?
+<step-2>
 
 #lead[
   Die Arbeiterkammer in deinem Bundesland bietet in der Regel
@@ -340,6 +387,7 @@ eurer AK nach! Auch Initiativen wie der Verein Papainfo bieten Webinare an.
 // ============================================================
 
 = Schritt 3: Der erste (Papa-)Monat steht dir immer zu!
+<step-3>
 
 #lead[
   Die erste gute Nachricht: Du hast in Österreich – tollerweise! – das
@@ -435,6 +483,7 @@ um deine Partnerin auch im Krankenhaus unterstützen zu können nach der Geburt.
 // ============================================================
 
 = Schritt 4: Hat mindestens einer von euch Anspruch auf einkommensabhängiges Kinderbetreuungsgeld?
+<step-4>
 
 #lead[
   Finde zuerst heraus, ob mindestens einer von euch Anspruch auf
@@ -602,6 +651,7 @@ von euch Anspruch hat, ist das pauschale KBG-Konto eure Alternative.
 // ============================================================
 
 = Schritt 5: Wie wollt ihr die Karenzmonate aufteilen? Könnt ihr mehr als zwei Monate Väterkarenz ermöglichen?
+<step-5>
 
 #lead[
   Falls mindestens einer von euch eaKBG-Anspruch hat: Starte hier mit den
@@ -642,6 +692,7 @@ dieses Ratgebers.
 
 
 == 5.1 Unbezahlte Karenz: Länger in Karenz sein als Vater
+<step-5-1>
 
 #lead[
   Das Dranhängen von unbezahlten Karenz-Monaten ist ebenso möglich, um die Karenz
@@ -723,6 +774,7 @@ und direkt die Herabsetzung der Beiträge beantragen:
 
 
 == 5.2 Das 20h/20h-Modell: Gemeinsam anpacken mit Eltern-Teilzeit!
+<step-5-2>
 
 #lead[
   Gleichberechtigte Partnerschaft und Equal Care kann man auch so gestalten,
@@ -786,6 +838,7 @@ natürlich Teilzeit versuchen zu vereinbaren. Ein Kündigungsschutz wie der
 
 
 == 5.3 Väterkarenz durch Urlaub verlängern
+<step-5-3>
 
 #lead[
   Eine weitere Möglichkeit, um die Väterkarenz zu verlängern: Du sammelst
@@ -806,6 +859,7 @@ Recht auf Karenz hinaus zu verlängern – falls der Arbeitgeber dies erlaubt.
 
 
 == 5.4 Arbeitssuchend & „Karenz“?
+<step-5-4>
 
 #lead[
   Du oder deine Partnerin ist gerade arbeitssuchend/arbeitslos? Die Job-Suche
@@ -849,6 +903,7 @@ Alles Gute für die Jobsuche!
 // ============================================================
 
 = Schritt 6: Ab wann soll euer Kind in Fremdbetreuung / Kindergarten gehen?
+<step-6>
 
 #lead[
   Sprich mit deiner Partnerin in Ruhe darüber, ab wann euer Kind in den
@@ -971,6 +1026,7 @@ Werte – und eure finanzielle Realität – am besten funktioniert.
 // ============================================================
 
 = Schritt 7: Eure Planung überprüfen lassen und den Kinderbetreuungsgeld-Antrag stellen
+<step-7>
 
 #lead[
   Ihr habt einen Plan für euch? Super! Damit euch aber kein Geld/Förderung
@@ -1024,6 +1080,7 @@ heruntergeladen werden.
 // ============================================================
 
 = Schritt 8: Anspruch auf Partnerschaftsbonus
+<step-8>
 
 #lead[
   „Haben die Eltern das Kinderbetreuungsgeld zu annähernd gleichen Teilen
@@ -1058,6 +1115,7 @@ sich für 12/2 entscheiden.
 
 #block(breakable: false)[
   = Schritt 9: Pensionssplitting
+  <step-9>
 
   #lead[
     Sprich mit deiner Partnerin über die freiwillige Option des Pensionssplittings.
